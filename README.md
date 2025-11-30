@@ -2,6 +2,8 @@
 
 Next.js で WebGPU を利用するサンプル
 
+https://next-web-gpu.vercel.app/
+
 ```ts
 //最大並列数
 const MaxThread = 64;
